@@ -1,0 +1,16 @@
+﻿{
+  "name": "avatarai-capstone",
+  "version": "1.0.0",
+  "description": "AI-powered custom avatar creator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0"
+  }
+}
